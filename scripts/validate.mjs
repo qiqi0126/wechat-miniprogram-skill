@@ -329,6 +329,7 @@ const requiredFiles = [
   'references/README.md',
   'docs/ARCHITECTURE.md',
   'docs/TRANSLATION.md',
+  'docs/LICENSE.zh-CN.md',
   '.github/workflows/validate.yml',
   '.github/ISSUE_TEMPLATE/bug_report.md',
   '.github/ISSUE_TEMPLATE/feature_request.md',

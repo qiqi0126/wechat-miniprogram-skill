@@ -60,7 +60,8 @@ wechat-miniprogram-skill/
 │   └── install.sh            # Installer for DSH (macOS / Linux)
 ├── docs/
 │   ├── ARCHITECTURE.md       # Bilingual architecture notes
-│   └── TRANSLATION.md        # Bilingual language/translation map
+│   ├── TRANSLATION.md        # Bilingual language/translation map
+│   └── LICENSE.zh-CN.md      # MIT 许可证中文参考译文
 └── .github/                  # Issue templates, PR template, CI workflow
 ```
 
@@ -170,7 +171,7 @@ GitHub Actions runs the same validator on every push and pull request (see `.git
 
 - Contributions are welcome — read [CONTRIBUTING.md](CONTRIBUTING.md) first. Please keep Chinese and English in sync.
 - Report a vulnerability privately as described in [SECURITY.md](SECURITY.md). Do not open a public issue for secrets or bypass techniques.
-- Released under the [MIT License](LICENSE).
+- Released under the [MIT License](LICENSE) ([中文参考译文 / Chinese reference translation](docs/LICENSE.zh-CN.md)).
 
 ---
 
@@ -223,7 +224,8 @@ wechat-miniprogram-skill/
 │   └── install.sh            # macOS / Linux 安装脚本
 ├── docs/
 │   ├── ARCHITECTURE.md       # 双语架构说明
-│   └── TRANSLATION.md        # 双语语言与翻译对照
+│   ├── TRANSLATION.md        # 双语语言与翻译对照
+│   └── LICENSE.zh-CN.md      # MIT 许可证中文参考译文
 └── .github/                  # Issue 模板、PR 模板、CI 工作流
 ```
 
@@ -333,4 +335,4 @@ GitHub Actions 在每次 push 与 pull request 时运行同一套校验（见 `.
 
 - 欢迎贡献——请先读 [CONTRIBUTING.md](CONTRIBUTING.md)，并保持中英文同步。
 - 安全漏洞请按 [SECURITY.md](SECURITY.md) 私下报告，不要为密钥或绕过技巧开公开 issue。
-- 项目基于 [MIT 许可证](LICENSE) 发布。
+- 项目基于 [MIT 许可证](LICENSE) 发布（[中文参考译文](docs/LICENSE.zh-CN.md)）。
