@@ -1,0 +1,35 @@
+{
+  "name": "wechat-miniprogram-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WeChat Mini Program Agent Skill (bilingual zh-CN / en): from idea to launch — docs, templates, snippets, validation. 微信小程序创造与制造技能（中英双语）。",
+  "keywords": [
+    "wechat-miniprogram",
+    "miniprogram",
+    "wechat",
+    "skill",
+    "agent-skill",
+    "deepseek-harness",
+    "templates",
+    "wechat-pay",
+    "cloudbase",
+    "bilingual"
+  ],
+  "license": "MIT",
+  "author": "qiqi0126",
+  "homepage": "https://github.com/qiqi0126/wechat-miniprogram-skill#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qiqi0126/wechat-miniprogram-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qiqi0126/wechat-miniprogram-skill/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  }
+}

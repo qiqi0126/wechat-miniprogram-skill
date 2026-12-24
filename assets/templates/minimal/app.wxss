@@ -1,0 +1,108 @@
+/* 全局设计 token —— 按 references/16-设计与交互.md 调整 | Global design tokens — adjust per references/16-设计与交互.md */
+page {
+  --brand: #07c160;
+  --brand-light: #e7f8ef;
+  --danger: #fa5151;
+  --warning: #ffc300;
+  --success: #07c160;
+  --link: #576b95;
+
+  --text-1: #1a1a1a;
+  --text-2: #3d3d3d;
+  --text-3: #888888;
+  --text-4: #bbbbbb;
+
+  --bg-page: #f5f6f7;
+  --bg-card: #ffffff;
+
+  --border: #e5e5e5;
+  --border-light: #f0f0f0;
+
+  --radius-sm: 8rpx;
+  --radius: 16rpx;
+  --radius-lg: 24rpx;
+  --radius-full: 9999rpx;
+
+  --gap-xs: 8rpx;
+  --gap-sm: 16rpx;
+  --gap: 24rpx;
+  --gap-lg: 32rpx;
+  --gap-xl: 48rpx;
+
+  --shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+  --shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+
+  --fs-xs: 22rpx;
+  --fs-sm: 24rpx;
+  --fs-base: 28rpx;
+  --fs-md: 32rpx;
+  --fs-lg: 36rpx;
+  --fs-xl: 44rpx;
+
+  background: var(--bg-page);
+  color: var(--text-2);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+view, text, scroll-view, swiper, button, input, textarea, image, navigator {
+  box-sizing: border-box;
+}
+
+/* 布局工具类 | Layout utility classes */
+.row { display: flex; align-items: center; }
+.col { display: flex; flex-direction: column; }
+.between { display: flex; align-items: center; justify-content: space-between; }
+.center { display: flex; align-items: center; justify-content: center; }
+.flex-1 { flex: 1; min-width: 0; }
+
+/* 文本工具类 | Text utility classes */
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.ellipsis-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 卡片 | Card */
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: var(--gap-lg);
+  margin: var(--gap) var(--gap-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* 安全区 | Safe area */
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* 按钮重置 | Button reset */
+button {
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  line-height: inherit;
+  border-radius: 0;
+}
+button::after { border: none; }
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 88rpx;
+  background: var(--brand);
+  color: #fff;
+  border-radius: var(--radius-full);
+  font-size: var(--fs-md);
+}
+.btn-primary[disabled] { opacity: 0.5; }
+
+.btn-hover { opacity: 0.8; }

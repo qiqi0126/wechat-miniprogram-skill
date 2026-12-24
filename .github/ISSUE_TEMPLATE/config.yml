@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability · 安全漏洞
+    url: https://github.com/qiqi0126/wechat-miniprogram-skill/security/advisories/new
+    about: Report secrets or exploitable flaws privately. 请私下报告密钥泄漏或可利用漏洞，不要开公开 issue。
+  - name: WeChat official documentation · 微信官方文档
+    url: https://developers.weixin.qq.com/miniprogram/dev/framework/
+    about: Account, review, payment, and API questions are answered by the official documentation. 账号、审核、支付与 API 问题请查看官方文档。

@@ -1,0 +1,43 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# WeChat DevTools personal settings
+project.private.config.json
+sitemap.json.bak
+
+# Local secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+private.key
+apiclient_key.pem
+apiclient_cert.pem
+
+# Build / packaging output
+dist/
+build/
+release/
+*.tgz
+*.vsix
+wechat-miniprogram-skill-*.zip
+
+# Python (only used by optional local tooling)
+__pycache__/
+*.pyc

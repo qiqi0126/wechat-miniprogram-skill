@@ -1,0 +1,4 @@
+/* Page styles · 页面样式
+ * Shared styles live in app.wxss; add page-specific rules here.
+ * 共用样式见 app.wxss，页面专属规则写在这里。
+ */

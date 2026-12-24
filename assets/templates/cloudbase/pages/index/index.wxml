@@ -1,0 +1,23 @@
+<view class="card">
+  <view class="title">云开发已就绪</view>
+  <view class="muted" wx:if="{{ loading }}">正在调用云函数 login...</view>
+  <view class="muted" wx:elif="{{ error }}">{{ error }}</view>
+  <view wx:else>
+    <view>openid：{{ user.openid }}</view>
+    <view class="muted">昵称：{{ user.user.nickname || '未设置' }}</view>
+  </view>
+</view>
+
+<view class="card">
+  <view class="title">数据库示例</view>
+  <view class="muted">todos 集合当前有 {{ count }} 条记录</view>
+</view>
+
+<button class="btn" bindtap="addTodo">添加一条测试数据</button>
+
+<view class="card">
+  <view class="muted">
+    使用前请完成：1) 修改 app.js 里的 CLOUD_ENV；2) 在云开发控制台创建 todos 集合；
+    3) 右键 cloudfunctions/login → 上传并部署。
+  </view>
+</view>

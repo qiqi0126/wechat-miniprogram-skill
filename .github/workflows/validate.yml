@@ -1,0 +1,54 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Run offline repository validator
+        run: node scripts/validate.mjs
+
+  scaffold-smoke:
+    name: scaffold and validate template smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Scaffold from minimal template (PowerShell available on ubuntu runners)
+        run: pwsh -NoProfile -File scripts/new-project.ps1 -Name smoke-minimal -Template minimal -AppId wx0000000000000000 -Dest "$RUNNER_TEMP/smoke-minimal"
+      - name: Scaffold from cloudbase template
+        run: pwsh -NoProfile -File scripts/new-project.ps1 -Name smoke-cloudbase -Template cloudbase -AppId wx0000000000000000 -Dest "$RUNNER_TEMP/smoke-cloudbase"
+      - name: Assert generated appid and file count
+        shell: pwsh
+        run: |
+          $cfg = Get-Content "$env:RUNNER_TEMP/smoke-minimal/project.config.json" -Raw | ConvertFrom-Json
+          if ($cfg.appid -ne 'wx0000000000000000') { throw 'appid was not replaced' }
+          if ($cfg.projectname -ne 'smoke-minimal') { throw 'projectname was not replaced' }
+          $n = (Get-ChildItem "$env:RUNNER_TEMP/smoke-minimal" -Recurse -File).Count
+          if ($n -lt 10) { throw "unexpectedly few files: $n" }
+          $cb = Get-Content "$env:RUNNER_TEMP/smoke-cloudbase/project.config.json" -Raw | ConvertFrom-Json
+          if ($cb.cloudfunctionRoot -ne 'cloudfunctions/') { throw 'cloudfunctionRoot missing' }
+          Write-Host "smoke ok: $n files"

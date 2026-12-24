@@ -1,0 +1,50 @@
+<view class="page">
+  <view class="profile">
+    <button class="avatar-btn" open-type="chooseAvatar" bindchooseavatar="onChooseAvatar">
+      <image wx:if="{{ user && user.avatar }}" class="avatar" src="{{ user.avatar }}" mode="aspectFill" />
+      <view wx:else class="avatar avatar-placeholder">头像</view>
+    </button>
+    <view class="info">
+      <input
+        class="nickname"
+        type="nickname"
+        value="{{ user.nickname }}"
+        placeholder="点击设置昵称"
+        bindblur="onNicknameInput"
+      />
+      <view class="uid" wx:if="{{ user && user.id }}">ID: {{ user.id }}</view>
+      <view class="uid" wx:else>未登录</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <button
+      class="cell"
+      open-type="getPhoneNumber"
+      bindgetphonenumber="onGetPhone"
+      phone-number-no-quota-toast="{{ false }}"
+    >
+      <text class="cell-label">手机号快捷绑定</text>
+      <text class="cell-arrow">›</text>
+    </button>
+
+    <button class="cell" bindtap="onOpenPrivacy">
+      <text class="cell-label">隐私保护指引</text>
+      <text class="cell-arrow">›</text>
+    </button>
+
+    <button class="cell" bindtap="onDeleteAccount">
+      <text class="cell-label danger">注销账号</text>
+      <text class="cell-arrow">›</text>
+    </button>
+  </view>
+
+  <view class="card">
+    <button class="btn-primary" bindtap="onLogout">退出登录</button>
+  </view>
+
+  <view class="tips">
+    本页演示：头像昵称填写能力、手机号组件、隐私指引入口、注销入口。
+    真实项目请接入上传与后端接口。
+  </view>
+</view>

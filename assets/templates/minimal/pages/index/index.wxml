@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="header">
+    <view class="title">示例列表</view>
+    <view class="subtitle">模板已内置加载态 / 空态 / 错误态 / 分页</view>
+  </view>
+
+  <!-- 首次加载 | First load -->
+  <state-view wx:if="{{ loading && !list.length }}" type="loading" />
+
+  <!-- 加载失败 | Load failed -->
+  <state-view wx:elif="{{ error && !list.length }}" type="error" bindretry="onRetry" />
+
+  <!-- 空数据 | Empty data -->
+  <state-view wx:elif="{{ !list.length }}" type="empty" bindretry="onRetry" />
+
+  <!-- 正常列表 | Normal list -->
+  <view wx:else class="list">
+    <view
+      wx:for="{{ list }}"
+      wx:key="id"
+      class="item"
+      hover-class="item-hover"
+      data-id="{{ item.id }}"
+      data-title="{{ item.title }}"
+      bindtap="onItemTap"
+    >
+      <view class="item-title">{{ item.title }}</view>
+      <view class="item-desc">{{ item.desc }}</view>
+    </view>
+
+    <view class="footer">
+      <text wx:if="{{ loading }}">加载中...</text>
+      <text wx:elif="{{ !hasMore }}">没有更多了</text>
+    </view>
+  </view>
+</view>

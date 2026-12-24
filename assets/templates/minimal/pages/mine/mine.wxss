@@ -1,0 +1,88 @@
+.page {
+  min-height: 100vh;
+  padding-bottom: calc(var(--gap-xl) + env(safe-area-inset-bottom));
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  padding: var(--gap-xl) var(--gap-lg);
+  background: var(--bg-card);
+}
+
+.avatar-btn {
+  width: 128rpx;
+  height: 128rpx;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--border-light);
+}
+
+.avatar {
+  width: 128rpx;
+  height: 128rpx;
+  border-radius: 50%;
+}
+
+.avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--border-light);
+  color: var(--text-4);
+  font-size: var(--fs-sm);
+}
+
+.info {
+  margin-left: var(--gap-lg);
+  flex: 1;
+  min-width: 0;
+}
+
+.nickname {
+  font-size: var(--fs-lg);
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+.uid {
+  margin-top: var(--gap-xs);
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 96rpx;
+  border-bottom: 1rpx solid var(--border-light);
+  text-align: left;
+}
+
+.cell:last-child {
+  border-bottom: none;
+}
+
+.cell-label {
+  font-size: var(--fs-base);
+  color: var(--text-2);
+}
+
+.cell-label.danger {
+  color: var(--danger);
+}
+
+.cell-arrow {
+  color: var(--text-4);
+  font-size: var(--fs-lg);
+}
+
+.tips {
+  padding: 0 var(--gap-lg);
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+  line-height: 1.8;
+}

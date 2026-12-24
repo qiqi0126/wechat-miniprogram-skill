@@ -1,0 +1,19 @@
+<view class="state">
+  <!-- 加载中 | Loading -->
+  <view wx:if="{{ type === 'loading' }}" class="spinner"></view>
+
+  <!-- 空 / 错误图标 | Empty / error icon -->
+  <view wx:else class="icon {{ type }}">
+    <text wx:if="{{ type === 'empty' }}">∅</text>
+    <text wx:else>!</text>
+  </view>
+
+  <view class="text">{{ displayText }}</view>
+
+  <button
+    wx:if="{{ type !== 'loading' && showRetry }}"
+    class="retry"
+    hover-class="retry-hover"
+    bindtap="onRetry"
+  >{{ type === 'error' ? '重新加载' : '刷新一下' }}</button>
+</view>
