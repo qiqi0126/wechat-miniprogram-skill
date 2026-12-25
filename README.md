@@ -611,3 +611,11 @@ Released under the [MIT License](LICENSE), with a [Chinese reference translation
 ### Disclaimer
 
 This repository is an independent knowledge resource and engineering scaffold for WeChat Mini Program development. It is not a Tencent or WeChat official product and does not constitute legal, tax, compliance or business advice. Platform rules, APIs, billing and review outcomes may change at any time; users must verify against the latest official WeChat documentation and remain responsible for their Mini Programs, accounts, qualifications, content and operations. The authors accept no liability for review failures, account penalties, data loss or any other loss arising from use of this skill, templates, snippets or scripts.
+
+---
+
+## 更多项目 · More Projects
+
+**qiqi0126** 持续发布 DeepSeek Harness 插件、Windows 桌面自动化、Agent 技能与独立游戏。浏览全部项目与中英双语介绍：[github.com/qiqi0126](https://github.com/qiqi0126)
+
+**qiqi0126** keeps shipping DeepSeek Harness plugins, Windows desktop automation, agent skills and indie games. Browse every project with bilingual docs at [github.com/qiqi0126](https://github.com/qiqi0126).
