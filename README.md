@@ -1,7 +1,7 @@
 # 微信小程序创造与制造 · WeChat Mini Program Skill
 
 <p align="center">
-  <img src="assets/icon.png" alt="WeChat Mini Program Skill icon" width="180" height="180">
+  <img src="https://cdn.jsdelivr.net/gh/qiqi0126/wechat-miniprogram-skill@main/assets/icon.png" alt="WeChat Mini Program Skill icon" width="180" height="180">
 </p>
 
 <p align="center">
